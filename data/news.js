@@ -1,5 +1,16 @@
 window.aiNews = [
   {
+    "title": "✅KEISOSUBBOTA",
+    "category": "AI News",
+    "source": "Serge AI",
+    "channel": "serge_ai",
+    "date": "2026-12-05",
+    "importance": 5,
+    "image": "https://cdn4.telesco.pe/file/AqJk2pC5C_M339zab_id5rA7ij8LY5H9lfmCwHYrGoDSlFV3viYd-si90IhdH8rzjff5hHBGwVCZct59XvZBBR6OdB6ILMOOJVwXrQdTtH0iPdVj8XJ2mk_viutKYC1q4EJi7czRhiistnDfvIqB6mHKgZooNtlApSTm6A2GdUJnfczWb3lcHe-TJi_g7vPlaFE5WQscefyAghx25YmgYrHXHRXQooTGHMM2kD64PLbM7374mo5qypKWr9ZoEaEad91UN3kBcU9tdpjeoKXdNSXEpsKy721cpEOzU5-X5Nbcyz3tef_uGrrTqeKlQNoHxAwsPDfTXKDToyopFh_uDA.jpg",
+    "summary": "✅KEISOSUBBOTA\n\n❤️Друзья, знаю, что пропал — не буду вдаваться в детали. Многие из вас писали в личку в инсте — интересовались всё ли со мной хорошо. Да. Всё ок. Спасибо. Это была последняя неделя без постов. С понедельника вернусь к написанию текстов... не хотел переводить всё на нейрогенерацию букв здесь. Спасибо, вам, что не смотря на отсутствие деятельности здесь долгое время, остаётесь подписанными. Всем хороших выходных. Обнял\n\nКейсосуббота — это рубрика, где мы делимся своими работами и взаимодействиями с ИИ. Это может быть что угодно:\n\n-картинки\n-анимации\n-текст\n-код\n-боты\n-песни\n-видео и т.д.\n\n❤️ Не забывайте оставлять обратную связь на работы других людей. Это очень ценно\n\nДавайте попробуем меньше разводить флуд в комментариях.\nДля разных вопросов у нас есть чат — там такое. А здесь давайте по делу. Читайте ниже пояснение\n\n👇А также читать пояснения и правила по ссылке ниже.\n\n❗️ВАЖНО&#33; Прочитайте по ссылке ниже пояснения:\n\nСсылка на пояснение для тех, кто не участвовал ни разу в этой рубрике. Или для тех кто не помнит, какие есть правила.\n\n+ ПУБЛИКАЦИИ ОТ ИМЕНИ КАНАЛОВ И ЕСЛИ У ВАС НЕТ НИКА В ТЕЛЕГРАМ— НЕ ПРОХОДЯТ СЕЙЧАС МОДЕРАЦИЮ\n\nТАКЖЕ - ЕСЛИ НЕ ПОЛУЧАЕТСЯ ОСТАВИТЬ КОММЕНТАРИЙ (БОТ БЛОЧИТ ВАС) — читайте здесь\n\n〰️Пояснения нужны для того, чтобы потом не удивлялись почему удалён тот или иной материал.\n\nСтавим реакцию🔥 этому посту и далее скидываем кейс (с использованием нейронок/ИИ/AI/whatever) в комменты ниже👇\n\nУ кого есть то, чем хочется похвастаться?🥳🥳🥳\n\nтри...\nдва...\nраз..\n🚀Поехали\n\n#keisosubbota@serge_ai",
+    "link": "https://t.me/serge_ai/1577"
+  },
+  {
     "title": "Про идеи для проектов",
     "category": "AI / Projects",
     "source": "Your Pet Project",
@@ -28,7 +39,7 @@ window.aiNews = [
     "channel": "your_pet_project",
     "date": "2026-12-02",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/OTUamBcnpx4nDquUNY-Zv2_SsY2z3nN9CHhggy4DajOQxzixNJcQkyR-BFtohik-4JPYpeCzLZGmVxAfpYiH4n5UhLvhjyOqaURO6EOfi7pKIyNFRamEZ4SEU67b6zN71izI8C_prGkTQM6hfs47jTpJ-UAz3-OJTsHhDKdIl83Ev9mGIoHeThNSiS6IMvPXxuSCcOGMLjeCblhVU8yQrRumRLqmKEtmzKfMLTZhUfPinO549VejwApAfh1m4RjUwbcHDhvf8Az-on_vdnQWf_F8lb5aslahaEtkg59ahmoOZfi-G39q0690VOskr-Wdx8Z7u2iB2Vj4Kr1Dq5NcIA.jpg",
+    "image": "https://cdn4.telesco.pe/file/t31nU57fm0EQnVY63Kc-W2-0Qtlj6IuEW9p9T_XjYKA1dD1fM2F909j-x7vO-CCA6TOAfImHGODwXXwmJGZ8_EyEuQyir07_jccmjZydCH50UIpq9QexYT58C2EWD-o8UW5BZW4ScmB6MlJyTQcW3_g9bLWgJmXdnqyCUGYYxuskdLf8Irmxn56gNyL9-wLtf7iO4c6mWZHxH8jii3_kbbhJ1XX9R1nSRBlJ4Iq0OvZG6m8SD0XkUiOHP7IJDNnzJJx3A3CryMnNsjjz0hrhTfV7IicC6nNfYbE5lVqTWv4r1bcCa1sI-5HCu80lrVIbvrsMRuw2FAiz79dbJ4BQ9g.jpg",
     "summary": "Подписчики накидали мемов",
     "link": "https://t.me/your_pet_project/859"
   },
@@ -138,7 +149,7 @@ window.aiNews = [
     "channel": "your_pet_project",
     "date": "2026-11-24",
     "importance": 4,
-    "image": "https://cdn4.telesco.pe/file/B2u34Om1x58Is1NS4mLd7kg1BGOIRR3oER6Q33W7AXIeBiDWetCw8p6veOWpe6KHfOzgLvjZBUpisU9NWP1KMzIADWptITg9Sl2y0C-Dro8DvS514VIEl4PEFzpatVr-nPCD4FqW87_XhAL_gaQvluCbGD1E0hnwavfPldW4FsKcFmwSxwcv9HC4vG8sV1PrifcF9SOVp-P83VDUSmc_9E1horpIVO-UAj0aJ7RGfjvC-tg36NVqZ-yp-8yGyUosZJ8OzfE6oOFJnZkDfrc2QyI04rmjnP-V3aqiF4jSNkNSHpoFrlWvLJuBhysqCxgVAByOvj22Y2YI0HH-hChXfQ.jpg",
+    "image": "https://cdn4.telesco.pe/file/vbvpYzi1wOGUaRXy_q9uFaP_SDo0U6KdvgVEKPl9J5u2OV93fM6RD19lex8ZKQfArarRJ5zREnu5UdNbQ64eSRNFYaxKTIb_Xq9IMaQpfyJcq2PYDSKimjnJZ5gc6O_LcIjwVG2WPXPb-lRp__wHiBoGY606UVp5wAGA9v1obQG86czvVfbFhX77zJFpHJa53Ic6qRHK_advpePDNQvrXQy7h3x3Im_xqTg7jDkUbgscT_1HuTROUn3XKmVtMsyLcGGsyV8YjVqsp6mUZBug-QBP_LYh6eaf2IfqxDgRkyBm_DhgGbbKw9u5WW1X8KhUTXNWD5S9x2yF60agRxpMEQ.jpg",
     "summary": "День до старта\n\nЗавтра стартует ноябрьский поток практикума.\n\nРезультаты программы – на скриншоте выше.\n\nКак это работает: находим трафик (он же спрос), быстро вайбкодим простой продукт, запускаем рекламу и отлаживаем воронку.\n\n7 причин, почему свой проект сейчас – идеальный карьерный хак:\n\n1. Железный аргумент на собесах: ты сделал продукт, за который в интернете платят деньги. Остальные умеют только двигать таски и ныть.\n\n2. Скиллы, которых нет у 99%: маркетинг, продажи, работа с клиентами – этому не учат ни в универе, ни на работе. Разберёшься один раз – пригодится на всю жизнь.\n\n3. Это весело: свой продукт, эксперименты, живые пользователи – это затягивает и открывает кучу возможностей.\n\n4. Следующая карьерная ступень: если хочешь в CTO, CPO или CEO – нужен опыт в продукте, маркетинге и продажах. Свой проект даёт всё это разом.\n\n5. Активы: продукты, которые мы запустили 5 лет назад, до сих пор приносят доход. Это не зарплата, которая заканчивается в день увольнения.\n\n6. Нет потолка: в найме твою зарплату определяет рынок, если таких, как ты, много – зарплата падает. В бизнесе потолка нет, &#036;2-3K в месяц за год – реально.\n\n7. Свобода: тебя могут сократить, не повысить, заставить разгребать километры багов за три копейки. Но когда есть доход с проекта – спокойно уходишь и спокойно ищешь новое.\n\nВ основе программы – только мой личный многолетний опыт: несколько проектов, которые я бутстрепил с нуля до выручки &#036;1M+ с прибылью 30%.\n\nПрактикум прошли разработчики, менеджеры, маркетологи, дизайнеры, консультанты и аналитики. Их результаты выходили здесь и будут выходить дальше.\n\nДля тех, кто сомневается, – ответы на частые возражения:\n\n– \"Очередные инфоцыгане\". Я продаю свой личный опыт. Делаю программу, которая была нужна мне 10 лет назад: тогда я набивал все шишки сам и было больно, а ты можешь пройти этот путь за 8 недель. Никаких гарантий, волшебных таблеток и успешного успеха не будет: будешь работать – будет получаться. Обучение – самый экологичный способ развивать этот канал дальше. Если всё равно мерещатся инфоцыгане – отписывайся, досвидули.\n\n– \"Пойду на следующий поток\". Проекты этого потока будут запускаться в январе – в месяц с самым дешёвым трафиком в году. Это лучшее время для старта – в следующий раз такая возможность будет только через год.\n\n– \"Мне не нужны курсы\". У нас лайв-программа: живые созвоны + задания + материалы в записи. Учимся на практике, а не в теории.\n\n– \"Какая статистика запусков?\". По прошлому году: все домашки сдают 30-50%, из них до запуска стабильно доходят 45%, из них в течение года каждый второй получает первые оплаты. Не сразу, постепенно, и это очень хорошие цифры.\n\n– \"А вдруг не получится\". Считаем потери: час по вечерам и небольшие фиксированные расходы на трафик и обучение. Считаем возможный выигрыш: проект, который через год может приносить прибыль и изменить твою жизнь.\n\n– \"Попробую сам по твоим постам\". Пробуй, но помни: посты вырваны из контекста, а самый частый запрос на программе – «я пытался сам и не понимаю, что делал не так».\n\nЗаполняй анкету и заходи на поток.\n\nСтарт завтра.",
     "link": "https://t.me/your_pet_project/840"
   },
@@ -160,7 +171,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-11-14",
     "importance": 4,
-    "image": "https://cdn4.telesco.pe/file/Tb4s0eGOtSfP23oczPNO4fUngEu5EHEsGkGCcSkz90J8p7o3tHdZuEWSUw3h7kukLYB8OSqFlMNSvjL4sfT2ZExE9sFQriaig7p7kdZ7M8ji_sel6NDOofJm2dmEmfuo0FP1OKNFNcJ-LopRlK7RQiD9FY4ECIPDJFsfCtIUwVyKubRq2ewpzsrlaw5Hn1Oat8U6zbFgep6NAAhgeGt5Bp68PKWh9xBoFrvqZc-4a8a6MFaVdEavM2M4fEVb-jbUJhx_wmpomcfmLBWUnXq2ifN_vu9Pg0zEyuUu2F2XnK71b1kyB1V1pbG00euS4CcsVGAl3aY7V2LOBeftZnyLKg.jpg",
+    "image": "https://cdn4.telesco.pe/file/sVUGkHwTWEugsHi5hmJ2UeQbLCX6x__gVG6Co7RZE2EQOsCiCHet94rrqwvvqWUL0rsz8iM_YbyEtXz0cFIF196je7X4JIKQhSHsA_tHivxRAzAk6ngQnsChYcxRJS48ZpMjqeng2q9zckTUHs_mIFQso5viiifpbfLWxnWOBkdqO-0isVaqKBQn-4gcLumEjBHCr1MMxDOE7zYeCSatBrDpU2B2H0qlxlZMM3aL82zbH2-WGO8ePuuS_caq8tv9SpYNxxwakQZHZCldAKfaSZnXmI0DbXD7QRCd3PvWKNLtxk6TY_7Y97FO43JDYShKzmgfe_qDTNkUPukmGB_XhQ.jpg",
     "summary": "✅KEISOSUBBOTA\n\nКейсосуббота — это рубрика, где мы делимся своими работами и взаимодействиями с ИИ. Это может быть что угодно:\n\n-картинки\n-анимации\n-текст\n-код\n-боты\n-песни\n-видео и т.д.\n\n❤️ Не забывайте оставлять обратную связь на работы других людей. Это очень ценно\n\n#keisosubbota@serge_ai",
     "link": "https://t.me/serge_ai/1574"
   },
@@ -171,7 +182,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-11-07",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/bP9yhgIzjgjF1EbhrMG6AfufR8aK2Iw9KyzDjE5ACtvwggT3_ue8IlpIGc0cC2nc_fgexmmD47BZGr79Saq4XCFuCS52f_15cKRtQ1ZsFfnDj6Gn4FBY9OAUVbZTugAz6buBwgXlHobLGFp-r2kflEgrHGd-C5YsGkq6PUelWooUMeCv7Rh2UfwVr1cgAh2CoIJJsisMeV4esmRVFkdWueoFWQVOBzAnOtJelHfRKepeAyzAr15TMsXtY2KuXJC91OFWSVHvshtAlAX5heH-9ZKATzNXOHFu1xDWNB-mkG3DD_VH0Yn1mpGzZKR2NCPwWNGRmon-S6knX0WCG19D7w.jpg",
+    "image": "https://cdn4.telesco.pe/file/MLmrYrk9FWLh51azSX6a5YcG49OFcospoAtHDxEa6W30C0YzpWrtcgpKhzb5FPCW-RVAR4xCr1w-w4jvgKjp3xsqoWlK0GDS26t3gwnfql3T67MCeT6nO2wzxzIm6Rs8sNRRyk-o7fZO12YCkk94VQ0Iv4mIc1FzYAHzwjATHcY7eZ66EKVRF8SJrD1emnZXLXquwSB0AJxWcacErn_CpZLOKwd4vBgOUdwHmx-Z1EL67OHAE9KAlXkp5OOeo3apMpxuHGd_b11RjbXHAyOQSXYX5_XXJGVsgyAMaWTKrIXAmI-zoRBWnzQ1Mik1nzAFMVGq-MPrF57dHSby8BombQ.jpg",
     "summary": "Да. Это она. Но пост не длинный",
     "link": "https://t.me/serge_ai/1573"
   },
@@ -193,7 +204,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-11-03",
     "importance": 5,
-    "image": "https://cdn4.telesco.pe/file/fGN6ekKABSLV4VC3oihDwUVbxxdfvJLY5biNax0_5mhU30vfLM2fHpYMRdahSV6y8XEjIazpdctAYbmv3fV-2vE_yC7lapLinQf41gUELGmQsSLYnncj574Vxs4Ewo1XUUKNvBhAwroVMP-QiIfun8bH3QvwGXG6enDNJEkdcTgFF15H7puIugwxwBMGLSlWFrnkEPdVv4PTIlZPV-JmDcg5IMC95Prp4D93gcUTsLx_ZNFS4XGCI96nU2B15M0JVE855S9bDNpWISM0mKcL-r6jNd3muZbHuqBxkGvcFzmZIzpXPRXtt1N2kqo_aj1kz6xcQVz6QTM5LTySOFqX-w.jpg",
+    "image": "https://cdn4.telesco.pe/file/IeCAy5q_1M07NGG0ZtsEtv9AJc79ijPMdoNt1uRJp-QqQz8r5j1VpeZucjE4Xv4BXH7H1KON3fLlj-ZMbjEUBYvIA807sgjTH_tJdZF8hwBMsrtPso_FWN07pggF9ih8rKxXMXd-nbAu2vLkPi78noQ193FT7TReVoE_SSw6ub1jatv3UuaaDibJQIH-OZhcxRObhjq1syNfl7RSHz5ec_z42ug-UHZJJelzFdjuz1Tf9OVFpRrIF9MCzt4szHlWZrhjTag4hBVZMFZqF_R-jNAy4sUTd2d5LUjM-FvsL6bX0fjkRN1pldPWyy1BcSw0f0V87Yzt7b8P5EkglxA6lQ.jpg",
     "summary": "Буквально в пятницу за 5 минут мой агент написал самообучающуюся нейросеть\n\nАгент на GPT 6.1 Sol. Да простую, да на 900к параметров. Но обучающуюся самостоятельно играть в шахматы. Потом рядом поставил мозг мухи, который тоже поставили обучаться шахматам. Модель сама себе правила веса и становилась чуть-чуть умнее, чем 50 игр назад. С мухой тоже, но тут веса правила у меня sol gpt 6.1. Я восхищался на видео (кто подписан — видел), что живём вот в такое время, что человек (я) вообще без знаний в этой теме получает собственную малюсенькую нейросетку. Написание заняло 5 минут примерно. Плюс фронтенд, чтобы удобнее было наблюдать. И я там в видосе сокрушался мол, если я такое могу сделать, то что могут шарящие люди и с более мощными моделями...\n\nИ вчера выходит новость как Astra поправила веса Qwen (маленького) и сделала его умнее без дообучения и новых данных. Qwen зацикливалась в рассуждениях и часто не успевала выдать ответ. Astra нашла связанный с этим компонент в весах и подавила его. Astra поменяла 0,016% весов и Qwen резко стал набирать в тесте MATH-500 почти в 7 раз больше баллов и по другим бенчмаркам тоже прирост в разы. Т.е. одна модель просто сделал другую модель умнее, не прибегая к дорогим способам.\n\nЯ в момент афигел, что это же почти тот же подпивасный мой эксперимент, только с более крутым результатом, от более шарящих людей. Можно ли считать это доказательством возможности изобретения RSI? Думаю, что почему нет? Т.е. любители открытых моделей сейчас тоже получают к ним дополнительный буст к производительности за те же деньги, а не просто возможность снять цензурные блоки.\n\nподробнее про эксперимент вот здесь\n\nКогда там уже SAI?",
     "link": "https://t.me/serge_ai/1570"
   },
@@ -204,19 +215,8 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-11-02",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/gFQqBI8SccjDHARivwA6MDBdkAobM46VHodlULXE8ZrMHT8CpeSyCPE-7FuJnrGHMKxMGc0IrkkoKYhcqPzEe0Il9f9_ZVIx0uJkvTdroRubBvG2qNmUSGn1mWwkr4pldlVAj4KRTOrjUEyDZ0WBGh2by0eOo77Fji8bLVY_p6B7Kt-gD_0OCmhC0lMB3wFdhRWjKefLgS9QJxup6qF_T5PAkEt-yjnJorY6S-iPr_-lyOgiGbvFpTJLyj2AC_XPRB2HPz4wganI1VoWWK3q6jwObzAS6iB8-zN9lAD2Ni4R9ihInN8my9nBpvTLmcvoS5Ln2D7yIT_j70m7nPwhKA.jpg",
+    "image": "https://cdn4.telesco.pe/file/jTU49pnzqdSeOsgRGILXcQPExUaBMoy0Bh9Nu9Mz4uBkuWKvksgUB5yllVCEqgOlcu0OtwbBxY0lkcn_74kAmxZqeByc4SFBdxCwWSdSnd0UJAwq19WTIFuRX4BRiVGssaev37pieJYVnsxPylUznJm6yLdywxFIb4uhM0f1xCmmy2uwLlnmwtqC9a_85UF9jJhLfEH7uinERZq6mK5xebk1mlx0ioIRhr5vVsjx1FOUBwnyjfFesrClGWU9mffcxEj7ksj1O0lhjyOYoYYEQ1WvGov9Nox1FZ09FB5ivMV56naJdeEVGHFObVXOmgpSplvqP6g4P6knZg95r8n67A.jpg",
     "summary": "Такого ни разу не постил (вообще далеко от ИИ)\n\nНо чего-то так рад за мужика, что просто оставлю здесь, на память\n\nНа фоне всех этих слухов про новую астру и мифос - меня больше впечатлил этот человек. Следил за ним последние пару лет",
     "link": "https://t.me/serge_ai/1569"
-  },
-  {
-    "title": "➡️Сунари и сунарыни&#33; Хорошая новость",
-    "category": "AI News",
-    "source": "Serge AI",
-    "channel": "serge_ai",
-    "date": "2026-10-29",
-    "importance": 3,
-    "image": "",
-    "summary": "➡️Сунари и сунарыни&#33; Хорошая новость\n\nSuno запускают cвой MCP. Теперь можно будет дать задачу своему агенту, чтобы он генерил песенки, пока вы спите или мажете пальцем кетчуп по хлебушку и руки грязные. Теперь без костылей и доступа к браузеру.\n\nПока что это бета.\n\nПодаться на ранний доступ можно вот здесь — ссылка. Заполняем и ждём ответа в течение 48 часов.\n\nА здесь совсем чуть подробностей",
-    "link": "https://t.me/serge_ai/1567"
   }
 ];
