@@ -61,7 +61,7 @@ window.aiNews = [
     "channel": "your_pet_project",
     "date": "2026-12-07",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/ecAddlRVFdvVyDnHb6lCGvgLY3W6BsPvJdQBTsCTXOdQSQUPvOMt9dAiGP_Pde8LO7b5o5tXXSzrFpEz0fTQMOGjy7EjuPdGpyPd1tzwLQJL7g19J4hG3XwzQTJkl55stV9PSHyhom4YV8hb8YXIdxyofIHFZc6d0zyClUn3HXKmpPYXs3Nw5HkXQe3zbITDyrvTy-3meJZUrUQdMXY02YkF68kvRYVX6PVG35Wm-yoSuOFfYiRT6-OQPfR-bdhRezbnDXcYSPlKnrcBgymvUHkE7MjnzBm45_uDXPTtNwLQtoI8Ljz1hyNTOLOR_NUzo4tY1W-QxGYhIWfQDTmpmg.jpg",
+    "image": "https://cdn4.telesco.pe/file/rZjHd9IRhe6PV5joR9nl2-sAgvliEorNPhWiReXl8XKPgS9bjPyffSxDpZcajpT_jKOMaEaC6PovOsmcgvQPP_aRXpgrRNUeE3yQTryMn5T0QeNOlkkW02Q5TagNzQASrJqItHVKqBsMXafm_pX99_oQleaF5XKAYRutuaYYlvp6ObgSJ_W-r84YtG-ORyvHpzt_K1duKzkImOcSxzQk3_osLv_jMjd_niYxixMcPpc01NzEpUxoYoBqXlC61AKe1JT92miJLuIy1YHLoowHNPyyY5LXIS_vwWn4G3iOaNkWztSC0WV8Pcfimifg3gxemTKyadM-vfNK_CRJAFLvDw.jpg",
     "summary": "Нормально вы контента насмотрели.\n\nВидимо придется становиться видеоблогером.",
     "link": "https://t.me/your_pet_project/867"
   },
@@ -94,7 +94,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-12-05",
     "importance": 5,
-    "image": "https://cdn4.telesco.pe/file/piNF0HBgenk0bavxM9xbQ-_43nXPMaoR4RebySAqfv4xoi-PcnbJqkOVLxdpvZd7xRQCoN22gMHjN15NWZlab70jS0qVstQXDkNI8bDoTGIAS41Jt3buoMK1gEY9P0nFXSd2d9rrslRaTDEzkw6ZhvWgHcFRvpUcLDM-ElBCfMavlrM4p9Cb7mcKaMg7xVoNK3Qht-LdpmIW90wiS8c-_WGWw8i3FjRIUBxo7BUZi_ZgUASYY-QbQGrzGPqM1hTAP66XLqo9MjuFG_rxr_OM8FyAuNTKSb73Z9htP5S5rQXMb0orT4Ta5LbA0_qrMV2uPWnkqpXH5MqZlaNtq-WBaw.jpg",
+    "image": "https://cdn4.telesco.pe/file/l6tiRih4TgpcdYuWJHJIDdWREgpSf-DpRZ9WwQTXuyqLykL-qt4f52bkAsMXF39cUZanBwT54WezQjam42_2tvKOu6pBpVVN56xCeEBmGbFvf-k7_6Q6Iua4uDmounNp03EUR6kg0M_A5kGVhs6XTVbY6rHgI-TLn7dtqenxUWx5rhryvC0KTBT4tphNLrsrUdyfYhtx-VVAQe3OdULr53seoZyQPSYXy6AcmbeGbivNvt8pyyOS9mko67uqZpQEV_O6E8eX8Bd-fK6FSIQQm_uvUTquxBRDkp566Fv6zhgDPjRfZ44LE-MFq3iFiLb4_pS7hFEGSWAQJM8bTbXypQ.jpg",
     "summary": "✅KEISOSUBBOTA\n\n❤️Друзья, знаю, что пропал — не буду вдаваться в детали. Многие из вас писали в личку в инсте — интересовались всё ли со мной хорошо. Да. Всё ок. Спасибо. Это была последняя неделя без постов. С понедельника вернусь к написанию текстов... не хотел переводить всё на нейрогенерацию букв здесь. Спасибо, вам, что не смотря на отсутствие деятельности здесь долгое время, остаётесь подписанными. Всем хороших выходных. Обнял\n\nКейсосуббота — это рубрика, где мы делимся своими работами и взаимодействиями с ИИ. Это может быть что угодно:\n\n-картинки\n-анимации\n-текст\n-код\n-боты\n-песни\n-видео и т.д.\n\n❤️ Не забывайте оставлять обратную связь на работы других людей. Это очень ценно\n\nДавайте попробуем меньше разводить флуд в комментариях.\nДля разных вопросов у нас есть чат — там такое. А здесь давайте по делу. Читайте ниже пояснение\n\n👇А также читать пояснения и правила по ссылке ниже.\n\n❗️ВАЖНО&#33; Прочитайте по ссылке ниже пояснения:\n\nСсылка на пояснение для тех, кто не участвовал ни разу в этой рубрике. Или для тех кто не помнит, какие есть правила.\n\n+ ПУБЛИКАЦИИ ОТ ИМЕНИ КАНАЛОВ И ЕСЛИ У ВАС НЕТ НИКА В ТЕЛЕГРАМ— НЕ ПРОХОДЯТ СЕЙЧАС МОДЕРАЦИЮ\n\nТАКЖЕ - ЕСЛИ НЕ ПОЛУЧАЕТСЯ ОСТАВИТЬ КОММЕНТАРИЙ (БОТ БЛОЧИТ ВАС) — читайте здесь\n\n〰️Пояснения нужны для того, чтобы потом не удивлялись почему удалён тот или иной материал.\n\nСтавим реакцию🔥 этому посту и далее скидываем кейс (с использованием нейронок/ИИ/AI/whatever) в комменты ниже👇\n\nУ кого есть то, чем хочется похвастаться?🥳🥳🥳\n\nтри...\nдва...\nраз..\n🚀Поехали\n\n#keisosubbota@serge_ai",
     "link": "https://t.me/serge_ai/1577"
   },
@@ -127,7 +127,7 @@ window.aiNews = [
     "channel": "your_pet_project",
     "date": "2026-12-02",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/pkYVwbD-QY49oTXy3m2JdMBtqXZTxJ-pcf7uieZLuwSMoUdcH_73w3XK_kCcwseS3nLcxgyneCEOC1Zsz3JsAOD9zEZGEjs3TnHz_HYhpyFkEZG2Mbw1atzagHy88OSpHNiHGC5mXNZ6NKld7690TClglUxG6qqSGsKwGAnidP5gi6XoD9UWrbQ-2jrUHE_nUuhq6gSLC8zkLAIj6ha-d0-tGpGhhnlH6COn3qHHciadzx1SbRA8SPAXsPPDn96WSXAol3YPpZIpj4E3Y6n9j7SKZdGheClB7pfZWhWC_GDYlD27Y-7p3ddWJsk_LPAtmuh0Fek6tCFWCTq2C7phSQ.jpg",
+    "image": "https://cdn4.telesco.pe/file/FJ9o_VAu9MmJ0YIV5_y1NYDZ0yF4ELqoP33YSeJFsDVa0K3Dhz5VwDIcYajzAiiQ842hlDLuj1jnMOdHMCByi1c89V9Cj3BiGjc815azJ5Qr7TlFKrELgiuHJRTzmy71ggOEuom6EP1a2y1UOw6VVF-M7n46MQODzhciwYhKutwdlTWqCA88Cdfxdxq0fGrPvpYMcDCmJWmNTmuR0NfMWTDyfgWidmLl-lT_5Qe2B837ev5USiEzB7Lyis0KLnA8g0PDQjVwyZDR9TXc5zH7behpXCGpF7MTnD0fAZTtAvAHN4V50rTsV-x44kMdiVy77MlMPAbKOtfptwFkT8q_fg.jpg",
     "summary": "Подписчики накидали мемов",
     "link": "https://t.me/your_pet_project/859"
   },
