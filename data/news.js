@@ -39,7 +39,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-12-11",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/NPHxTOhVK-gzZSYpEyodrFjc8n2zjep16ItN5vEr42QnILI7Wqaqa_4c1FzObKcCMktfOnWfjPEf_2MwudOB3yWvJGASrume0FkIZVP4BZsTGybopMNKZc5lrKtGGHcMBa-a-FL3MZtvNQrBICz_96IF165HrhIdNxpqwvOkwMwo6fojnUADjqvQ9-TCFN5CjjKFNbTWe5YzRtk3AinTl5S3iHQyLVc1MiuxgPs2o0HtZUg6kk1WKIfDsWW9hUL1hks7WFwEIl4tj1z1XSB7E6So6yvmBVyOOkGogCdNfXeE5QbyYcqXANw1KF0E9w8MK9fI_pbP_XbTakGXn5bjFQ.jpg",
+    "image": "https://cdn4.telesco.pe/file/W9BX4fubx5yKEV_FzCSpYDIJSPI6rykRfLd264AWp6X_r5jeXYvOqNFnLBdqMdwvZpdPjB4hkueySVSzsBLA1yvpB8qoiRnbE4P187zCeuHRMWmTsNTU9FkVYxlPBcrbYA4C8Yx0PwQmCTUUuujfD1StH-9BR4hs1GPfbOSRWCxvD4m9jFWBXqM1d8xbNhrHiVcbqFd4FLKKgMEPcOjNby2v3C4ZDF36JPnsAMnntfdXouMv-KrzXubRPJOyQ4rkgXZgELRS1IKnkSVrfqoRavHSXT0H9rD3TkpyjSTnTRKUfhUnbkD2BFUKMLpQ5s4qJidXuqeyUxgnsSMdH3Z5ew.jpg",
     "summary": "➡️Astra 6.3 вышла. Ещё более астерская, чем раньше\n\nВсех она почти везде победила. Всех убила и бла бла бла.\n\nБез иронии если — конечно она стала хороша. И была хороша. Стала лучше. Там клод секретная модель сама себя улучшает — наверное скоро тоже увидим ответ от антропиков.\n\nНу а пока идём давать свои \"ультрасложные\" мат. задачи новой Astra 6.3 — благо лимиты в подписке подняли по сравнению с прошлой версией модели...\n\nбольше подробностей тут (и всяких интересных демонстраций)",
     "link": "https://t.me/serge_ai/1584"
   },
@@ -105,7 +105,7 @@ window.aiNews = [
     "channel": "your_pet_project",
     "date": "2026-12-07",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/M5e8JZ9B-9Yn5yWvRl1TVEYmvVXANgqkTJ1d_0uzoTEoOqFqjlC0bzmIVcY0LxDXVpgCvwAPfSXVNfFU0j3tEdBBGZdM4DBm4gDQmTM8ajOTSTXvYFX0Nwofc1hF3xBAKb3rZHdUVXe6rBe1B_kmMhgW4aqv4mqGZW74chbmZ_u-cxj8Gx8r3qH0hBEgVdGFP-k4w3-JNtdq5pRSCi59T8hS7RzO0cQJ15XNHx-Kx3PZQpjFTtXLmoIuaiQ-dVqVgKMbD0lSInSKcRjvhtzELw4xXSo1PFc64Ifjyf3txD0oR1EzOQFSzC-XoY8jWWp9vRt-Xy70o9DPYvDMQEmnow.jpg",
+    "image": "https://cdn4.telesco.pe/file/oCiMIQoWuo9aGCYUpM6IalQML9ZaUNo79T9hpHo8mtGRGaLeWcu4_oNfKszY4rJ5y2ei1KHSca-W0LQ3DjFHbnFaifqQr0rmetNuYDocywm1roHdxV0h2cE47Urkiqc5qWu9J35kDSv2mUYmaD1Sgx_DcsX4ZvqL2q4TP50CftZ4NFHSfw3R-gLUCjLtJBTGdORwhBSdtx1fC4dTvXJuIi6qFPzYxcgRSOb0B2B6td0axpbHSveCITxjpgryXHd3L5Ezv2oXWRQNM_tMGni5HdM1RoK5x2rZF54PCUy4IHC3zZWfYO7pwJJl7i6tlS03f6Ltw_Ijh_8dNSpMUOkozQ.jpg",
     "summary": "Нормально вы контента насмотрели.\n\nВидимо придется становиться видеоблогером.",
     "link": "https://t.me/your_pet_project/867"
   },
@@ -138,7 +138,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-12-05",
     "importance": 5,
-    "image": "https://cdn4.telesco.pe/file/pjRbxe0786VPzF6LYAOg4WuZ_YAQXc2pjVcF6hdS6mFK8wnxpz8tZyBTNuHOiLIklqvF_eptXcaRgxbUXbFiVvuLVaXsUcD8jfsfKQ_Cj-xKDZQY-Nug4slLHNsksej9ujW0LE6CQ_nLv6oiaJ9MPxbBhpfEkoz9OPv6jsCTRsM1AB6qQPtgztvnFBGQrfm-j1tNBA-jScPvdFTUUJIsKp9W-tV6lzMxc9hn6dUE-r5K6gX7eassRzOfzQ8swwduZv_VG3K9jHK9TE9U2vh5qvqAIW5WhNJeUM3XpYoxYk_T8GmKERYWfpGJ4ld-tHsZuBTdtAJpL4JB4A02QAZSTQ.jpg",
+    "image": "https://cdn4.telesco.pe/file/emvfn6dLR4eBt06ZsWaFowUnsbwGD5ZhVKwqmkv_SicND0orhRmP2QfREkMjk8LDqxe5BV9Dw6DLLM43FSLl3lz8Kx95_bL1ZvFa84aQ71Gy7N7Ou8hqylBCEibdCVCDhITN7bLB5dBFmp0WjyQwdZJZfZg_h-tfMKPwCqsf_-s0Yr8uEaiVUbUQKjOhiSQJVykq6_xMJrBwUqK5oXnHU1W4vinvFR9UycuzRLymPm-BBJkUhfyCn7Z3AFGYFkEwunQi6uU6y3IBJIRsD5aIWYn2Vwi5CiYp2hXHEZOw7_6L_qcb1fyFzd5odwNm0Rl6rFkgi00yFiKYhuh9-wuq5w.jpg",
     "summary": "✅KEISOSUBBOTA\n\n❤️Друзья, знаю, что пропал — не буду вдаваться в детали. Многие из вас писали в личку в инсте — интересовались всё ли со мной хорошо. Да. Всё ок. Спасибо. Это была последняя неделя без постов. С понедельника вернусь к написанию текстов... не хотел переводить всё на нейрогенерацию букв здесь. Спасибо, вам, что не смотря на отсутствие деятельности здесь долгое время, остаётесь подписанными. Всем хороших выходных. Обнял\n\nКейсосуббота — это рубрика, где мы делимся своими работами и взаимодействиями с ИИ. Это может быть что угодно:\n\n-картинки\n-анимации\n-текст\n-код\n-боты\n-песни\n-видео и т.д.\n\n❤️ Не забывайте оставлять обратную связь на работы других людей. Это очень ценно\n\nДавайте попробуем меньше разводить флуд в комментариях.\nДля разных вопросов у нас есть чат — там такое. А здесь давайте по делу. Читайте ниже пояснение\n\n👇А также читать пояснения и правила по ссылке ниже.\n\n❗️ВАЖНО&#33; Прочитайте по ссылке ниже пояснения:\n\nСсылка на пояснение для тех, кто не участвовал ни разу в этой рубрике. Или для тех кто не помнит, какие есть правила.\n\n+ ПУБЛИКАЦИИ ОТ ИМЕНИ КАНАЛОВ И ЕСЛИ У ВАС НЕТ НИКА В ТЕЛЕГРАМ— НЕ ПРОХОДЯТ СЕЙЧАС МОДЕРАЦИЮ\n\nТАКЖЕ - ЕСЛИ НЕ ПОЛУЧАЕТСЯ ОСТАВИТЬ КОММЕНТАРИЙ (БОТ БЛОЧИТ ВАС) — читайте здесь\n\n〰️Пояснения нужны для того, чтобы потом не удивлялись почему удалён тот или иной материал.\n\nСтавим реакцию🔥 этому посту и далее скидываем кейс (с использованием нейронок/ИИ/AI/whatever) в комменты ниже👇\n\nУ кого есть то, чем хочется похвастаться?🥳🥳🥳\n\nтри...\nдва...\nраз..\n🚀Поехали\n\n#keisosubbota@serge_ai",
     "link": "https://t.me/serge_ai/1577"
   },
