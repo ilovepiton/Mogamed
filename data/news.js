@@ -204,7 +204,7 @@ window.aiNews = [
     "channel": "your_pet_project",
     "date": "2026-12-07",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/akjM4_J5nUP6_igWnQhAVsw_Pj6mAG2CP-GaZSbXLG0_LdJrJi_u82LDGGZ6XLV9iXPFvdu3NsIbrB1eEV5DZHJHAcrc3r98EIp7ewzb3fjMmtWOD5mgGBgSQYseLLVZMY1jSCf931OV5YOBpYTahh4Vg3SFx6MOhqxpFlXbFrZnUAaRiX30Ylx61QplC2ZCc1IfGmrWnPs-pEi2mvVyXq21FL39XKSQNCCYmpo85m6MDdZ40S_oC24hbS3hyOYEZWGZ0QDLyk-7JPMHtZGmZR3Wn3kGpu6Qi9zkswlSnDpbbYRPCEhCpPDMPQegBNh3Y5QajcG6IgMyqg8C4hgnNg.jpg",
+    "image": "https://cdn4.telesco.pe/file/GoZinqwag72q8z5wFYJCLXn0rTn1rk73Ngbk8wC4w-eUMy0gZ1QgyvcxZEn77YT82DRM45alR0iAnSbshGovxGJq4b18qzjSfSPwRfbV5rVMS42_dnTd1LMrj-YYWZWUpevZ1UAf7paylN3BpGDfMc1AtBiPgY0gyWXKD5bhb-mCEmc1Cim4_uF7OIliYZKaQHnOLgO6I_mzDt5sywaQoStL2nE1cbI2XHIQ5gsrW9abFwcKiLUcAH38yIZDAh6KoX71O6lVqo9VcekWHm7PD1X8352acVT4YgVtcH3cNi-mkPEuEvjxfHxUH8cfPLCHy1xwJ1M7e9bvLey5DlkOtw.jpg",
     "summary": "Нормально вы контента насмотрели.\n\nВидимо придется становиться видеоблогером.",
     "link": "https://t.me/your_pet_project/867"
   },
