@@ -1,5 +1,16 @@
 window.aiNews = [
   {
+    "title": "Не делай стартапы как в силиконовой долине",
+    "category": "AI / Projects",
+    "source": "Your Pet Project",
+    "channel": "your_pet_project",
+    "date": "2026-12-23",
+    "importance": 3,
+    "image": "",
+    "summary": "Не делай стартапы как в силиконовой долине\n\nВышел новый видос на нашем ютубе. Перемываем косточки стартапам и венчурной модели.\n\n🌐 Смотреть на YouTube\n\n0:38 – что не так с венчурными инвестициями\n3:48 – стартапы – это казино?\n4:43 – поднять инвестиции важнее прибыли?\n6:36 – можно ли запускать успешные проекты без инвестиций?\n9:53 – венчурная модель теряет актуальность\n\nP.s. знаю я, что она кремниевая",
+    "link": "https://t.me/your_pet_project/882"
+  },
+  {
     "title": "Продажи – это касдевы, только с деньгами",
     "category": "AI / Projects",
     "source": "Your Pet Project",
@@ -207,16 +218,5 @@ window.aiNews = [
     "image": "https://cdn4.telesco.pe/file/H71QtK_7XWIQh2ZY60HQq5Cbb7YuhiG2H73iz0A04NJQqPHxlekCQbcDXhH_A7lCf5gssuVFpYh2U2vy53gpdB4obt_wxeqQ-L3asLXbrvzVmAsqFdrpqBWGfeqFep_pLEGVIK8PVoJ149W0aBzRNEwbc7nuLtQl9u1i88RyNgKbeaoWwYdWb7krzRvtbW9sSkZL5EKnz7u9ohiCm5stwJzFOVOJRfKNpbFxJMEC1SNijvQyV9eC3iB0PgONEw5cNQ9M2fhSihVsXQrMZYgqzYjqc4acEJ7mm0NTnH-cQHrS5SjHNvPfGjXVVvYIkG-M1hjaZzH4BBBAnp6Mz-o2-A.jpg",
     "summary": "➡️Astra 6.3 вышла. Ещё более астерская, чем раньше\n\nВсех она почти везде победила. Всех убила и бла бла бла.\n\nБез иронии если — конечно она стала хороша. И была хороша. Стала лучше. Там клод секретная модель сама себя улучшает — наверное скоро тоже увидим ответ от антропиков.\n\nНу а пока идём давать свои \"ультрасложные\" мат. задачи новой Astra 6.3 — благо лимиты в подписке подняли по сравнению с прошлой версией модели...\n\nбольше подробностей тут (и всяких интересных демонстраций)",
     "link": "https://t.me/serge_ai/1584"
-  },
-  {
-    "title": "Миллионы долларов на Библейских приложениях",
-    "category": "AI / Projects",
-    "source": "Your Pet Project",
-    "channel": "your_pet_project",
-    "date": "2026-12-10",
-    "importance": 4,
-    "image": "https://cdn4.telesco.pe/file/NWeENOhxnRBtB0JKb5sQJaBWAMd_cj_WtStv2GLteqoaFVtIi_rNt_NmYbYfo7O3yi5KyQVOBaFegr0vgzGWzvBzeIpmwcqDvuGpWlUvn-eL80DHkO1AXL-AvBz3zAchkZzyhmwzqeG8HM50HSbUj0kdMTtOtJA5ETbLeS5DF5NUZ53W_hjPLt7RLcwuGuVW07vE9bSgf3O6bO2L6Y-Toosk6YMgmEe9Xd7z2Jgksf4AAk2p0pthZSbB9BDje_eae6BT73DZvHRX6VWpeV4xNmNFunr12V3offuEf3KApBMEMXDS5h0KFtTJb4HkxLMVO-8STe9Vnt1D8yNLK7peaQ.jpg",
-    "summary": "Миллионы долларов на Библейских приложениях\n\nВот несколько взлетевших примеров:\n\nScroll The Bible – &#036;2 млн в месяц\n\nЭто христианский тик-ток, где вместо брейнрота и танцев стихи из Библии. А за &#036;40 в год ты получаешь их разборы и планы чтения.\n\nBible Chat – &#036;900K в месяц, Haven – &#036;400K\n\nОбычные чат-боты, которые отвечают с опорой на Библию. У Bible Chat подписка даёт безлимитные диалоги, у Haven бесплатного режима нет в принципе.\n\nBible Widgets – &#036;400K в месяц\n\nСмотришь на экран блокировки, чтобы проверить время, а там цитата из Библии. Подписка убирает рекламу и открывает все темы и подборки стихов.\n\nBible Note – &#036;200K в месяц\n\nВключаешь запись на проповеди. После службы у тебя в телефоне расшифровка и короткий конспект. Подписка даёт больше запросов к ИИ и открывает все инструменты для заметок.\n\nBibleScroll – &#036;100K в месяц\n\nХочешь полистать рилсы? Сначала дочитай отрывок из Библии. За эту блокировку берут подписку.\n\nИ это при том, что Библию можно бесплатно читать и изучать в приложениях YouVersion: у них больше миллиарда установок, но это некоммерческая структура, так что денег они не берут.\n\nВот только можно скачать и потом ни разу не открыть.\n\nА такие приложения встраивают Библию в твои ежедневные привычки: листаешь ленту или проверяешь время – получаешь свою долю духовности.\n\nЗа это и платят.",
-    "link": "https://t.me/your_pet_project/869"
   }
 ];
