@@ -127,7 +127,7 @@ window.aiNews = [
     "channel": "serge_ai",
     "date": "2026-12-21",
     "importance": 3,
-    "image": "https://cdn4.telesco.pe/file/tIGXUHXSNwoT3kealGIUDVMozE0kZiKgOSbYgLexy1BtW5oQU5RLkLlJpL7qc2jX3OvUuixgBhQW9zwhVZSetCHNjqVbnQxq6tY0W2q2a0ia9d68WUKo7gf5xYn2-EKdfwGQf0dVm5ygBdpGweyje9k-Hfo9679nKgF1thJlilMYGGO-RhnTHR-heUOi1iyXw3HTIhOSi9VOWqlYGVM8Kf91xf9D4H1veAomyt1qYzOE6jD9zAg87VqhT0hVEy03LfXYVRsGi5AuuEDOIrVRvf9gzyDWzy3xYaR-F31Gvp5F0eQfS2MqP1Dj5anf8KjNZemnxOwZsgaraNeENHKEGw.jpg",
+    "image": "https://cdn4.telesco.pe/file/uupHZT2Rw5MBTJq1DPo9UptvAj0yJ3lKqCExhsm0pP3oQ2pONACACKNRSLd8z6ezXBh3PUtcuKZ5oIT_ygdWeBhY7U1FJKZMKdBhR6zp0r9GbyPNQePrkVbOXLzojLnUYp7fghbzOr0ZIh9qL7lyd7X8Ecl48zJ9oQEfFBxh3ytEM2Wr2QlpDzfMsS7I_hW1FcgVoh-XfSXEzPSUV15iG6TGItzYacYlIzyzUwadmTTq2CCnqhB-xf9oNKFmoRU2D5dNTa_elBbSvLZYIFwBHfHZoyw1niuYhQLpe-OPksa3dfkQc0ktBWLQSWP65Si4bBJTDOwmBg59yAIwQrSn1w.jpg",
     "summary": "⚡Срочно несём воздушную переобувалку. Вышли Opus и Sonnet 5.6\n\nПо табличке видим, что \"мдааааа денёчек...\". Опус конечно могёт — мОгнул всех, если повозлите (а вдруг меня читает молодёжь).\n\nБолее подробно читаем — тут\n\n+ выписали 2х лимиты до 3.01 и один бесплатный сброс",
     "link": "https://t.me/serge_ai/1594"
   },
